@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="112" viewBox="0 0 1180 112" role="img" aria-label="Language Velocity Bar">
   <rect width="1180" height="112" rx="16" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5"/>
-  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" letter-spacing="2" fill="#000000">CODE VELOCITY // TOP LANGUAGES</text>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="800" letter-spacing="2" fill="#000000">TOP LANGUAGES</text>
   <text x="1154" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#525252">LIVE REPOSITORY TELEMETRY</text>
   <rect x="26" y="52" width="1128" height="12" rx="4" fill="#E5E5E5"/>
   <rect x="26.0" y="52" width="751.7" height="12" rx="3" fill="#000000"/><rect x="780.7" y="52" width="232.3" height="12" rx="3" fill="#262626"/><rect x="1016.0" y="52" width="72.0" height="12" rx="3" fill="#525252"/><rect x="1090.9" y="52" width="52.9" height="12" rx="3" fill="#D4D4D4"/><rect x="1146.8" y="52" width="18.1" height="12" rx="3" fill="#525252"/>

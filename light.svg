@@ -29,7 +29,7 @@
     <rect width="1180" height="556" fill="url(#hGrid)"/>
     <line x1="24" y1="48" x2="1156" y2="48" stroke="#D4D4D4" stroke-width="1"/>
     <rect x="24" y="19" width="7" height="7" fill="#000000"/>
-    <text x="40" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="2" fill="#000000">SAHIL.EXE // SYS.01</text>
+    <text x="40" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="2" fill="#000000">SAHIL LALE</text>
     <text x="590" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.8" fill="#525252">18.5204° N · 73.8567° E — PUNE, IN</text>
     <circle cx="1096" cy="23" r="3" fill="#000000"><animate attributeName="opacity" values="1;0.15;1" dur="1.3s" repeatCount="indefinite"/></circle>
     <text x="1107" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5" fill="#000000">ONLINE</text>
@@ -847,7 +847,7 @@
     </g>
     <path d="M 42 90 L 42 80 L 52 80 M 422 90 L 422 80 L 412 80 M 42 348 L 42 358 L 52 358 M 422 348 L 422 358 L 412 358" fill="none" stroke="#525252" stroke-width="1.2"/>
     <line x1="44" y1="376" x2="420" y2="376" stroke="#D4D4D4" stroke-width="1"/>
-    <text x="44" y="398" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#525252">BIOMETRIC MESH // 790 PTS</text>
+    <text x="44" y="398" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#525252">PORTRAIT · PUNE, IN</text>
     <text x="44" y="426" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#000000">Systems &amp; Full-Stack</text>
     <text x="44" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#525252">Scalable Web · Real-Time Architectures</text>
     <path d="M 44 478 Q 91 462, 138 478 T 232 478 T 326 478 T 420 478" fill="none" stroke="#000000" stroke-width="1.4" opacity="0.7">
@@ -865,13 +865,13 @@
       <ellipse rx="11" ry="32" fill="none" stroke="#000000" stroke-width="0.9"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/></ellipse>
       <circle r="3" fill="#000000"/>
     </g>
-    <text x="466" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="2.2" fill="#525252">OPERATOR // 01</text>
+    <text x="466" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="2.2" fill="#525252">HELLO, I AM</text>
     <text x="464" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-3" fill="#000000">SAHIL</text>
     <text x="696" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-3" fill="none" stroke="url(#shine)" stroke-width="2">LALE</text>
       <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#262626" opacity="1">SOFTWARE ENGINEER<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.220;0.245;0.97;1" dur="12s" repeatCount="indefinite"/></text>
       <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#262626" opacity="0">FULL-STACK ARCHITECT<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.470;0.495;1" dur="12s" repeatCount="indefinite"/></text>
       <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#262626" opacity="0">SYSTEMS BUILDER<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.720;0.745;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#262626" opacity="0">CS UNDERGRAD // MIT-WPU<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.970;0.995;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#262626" opacity="0">MIT-WPU · B.TECH CSE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.970;0.995;1" dur="12s" repeatCount="indefinite"/></text>
     <rect x="466" y="238" width="670" height="1" fill="#D4D4D4"/>
 
     <rect x="466" y="254" width="328" height="74" rx="10" fill="#F7F7F7" stroke="#D4D4D4" stroke-width="1"/>
@@ -894,7 +894,7 @@
     <text x="824" y="384" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#000000">Pune, Maharashtra, India</text>
     <text x="824" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#525252">sahil-tech.netlify.app</text>
 
-    <text x="466" y="454" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#525252">SIGNAL TELEMETRY</text>
+    <text x="466" y="454" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#525252">BUILD TELEMETRY</text>
       <rect x="466.0" y="478" width="3.2" height="3" rx="1.5" fill="#000000" opacity="0.85"><animate attributeName="height" values="3;12;3" dur="0.60s" repeatCount="indefinite"/><animate attributeName="y" values="489;480;489" dur="0.60s" repeatCount="indefinite"/></rect>
       <rect x="473.2" y="478" width="3.2" height="3" rx="1.5" fill="#000000" opacity="0.85"><animate attributeName="height" values="3;16;3" dur="0.78s" repeatCount="indefinite"/><animate attributeName="y" values="489;476;489" dur="0.78s" repeatCount="indefinite"/></rect>
       <rect x="480.4" y="478" width="3.2" height="3" rx="1.5" fill="#000000" opacity="0.85"><animate attributeName="height" values="3;20;3" dur="0.96s" repeatCount="indefinite"/><animate attributeName="y" values="489;472;489" dur="0.96s" repeatCount="indefinite"/></rect>

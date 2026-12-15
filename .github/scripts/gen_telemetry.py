@@ -65,7 +65,7 @@ def main():
         active_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="76" viewBox="0 0 1180 76" role="img" aria-label="Active Signal">
   <rect width="1180" height="76" rx="14" fill="{t["bg"]}" stroke="{t["st"]}" stroke-width="1.5"/>
   <circle cx="28" cy="38" r="4" fill="{t["t1"]}"><animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></circle>
-  <text x="44" y="33" font-family="{FONT_MONO}" font-size="9.5" font-weight="800" letter-spacing="1.8" fill="{t["t3"]}">ACTIVE SIGNAL // LAST PUSHED</text>
+  <text x="44" y="33" font-family="{FONT_MONO}" font-size="9.5" font-weight="800" letter-spacing="1.8" fill="{t["t3"]}">RECENTLY UPDATED</text>
   <text x="44" y="54" font-family="{FONT_MONO}" font-size="14" font-weight="800" fill="{t["t1"]}">{html.escape(repo_name)}</text>
   <line x1="290" y1="18" x2="290" y2="58" stroke="{t["st"]}" stroke-width="1"/>
   <text x="312" y="33" font-family="{FONT_MONO}" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="{t["t3"]}">LATEST COMMIT</text>
@@ -95,7 +95,7 @@ def main():
 
         langs_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="112" viewBox="0 0 1180 112" role="img" aria-label="Language Velocity Bar">
   <rect width="1180" height="112" rx="16" fill="{t["bg"]}" stroke="{t["st"]}" stroke-width="1.5"/>
-  <text x="26" y="34" font-family="{FONT_MONO}" font-size="10.5" font-weight="800" letter-spacing="2" fill="{t["t1"]}">CODE VELOCITY // TOP LANGUAGES</text>
+  <text x="26" y="34" font-family="{FONT_MONO}" font-size="10.5" font-weight="800" letter-spacing="2" fill="{t["t1"]}">TOP LANGUAGES</text>
   <text x="1154" y="34" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="{t["t3"]}">LIVE REPOSITORY TELEMETRY</text>
   <rect x="26" y="52" width="1128" height="12" rx="4" fill="{t["bar_bg"]}"/>
   {"".join(bars)}
