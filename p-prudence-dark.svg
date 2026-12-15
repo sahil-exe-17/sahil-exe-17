@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="232" viewBox="0 0 580 232" role="img" aria-label="PRUDENCE">
-  <rect width="580" height="232" fill="#080808" stroke="#242424" stroke-width="1.5" rx="18"/>
-  <rect x="0.75" y="0.75" width="578.5" height="230.5" rx="18" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="110 1500" stroke-opacity="0.75">
-    <animate attributeName="stroke-dashoffset" from="0" to="-1610" dur="7.5s" repeatCount="indefinite"/>
-  </rect>
-  <text x="28" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#737373">01 · SIH 2026 · GOVTECH</text>
-  <circle cx="550" cy="30" r="3" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
-  <text x="28" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.8" fill="#FFFFFF">PRUDENCE</text>
-  <text x="28" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#D4D4D4">Automated architectural &amp; civil</text>
-  <text x="28" y="134" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#D4D4D4">blueprint compliance engine (DCR/NBC).</text>
-  <g transform="translate(496, 122)" opacity="0.8">
-      <rect x="-40" y="-40" width="80" height="80" fill="none" stroke="#737373" stroke-width="1"/>
-      <rect x="-26" y="-26" width="52" height="52" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="6 4">
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="230" viewBox="0 0 700 230" role="img" aria-label="PRUDENCE AI">
+  <path d="M 24 1 L 570 1 L 586 16 L 699 16 L 699 206 L 676 229 L 1 229 L 1 24 Z" fill="#080808" stroke="#262626" stroke-width="1.5"/>
+  <path d="M 24 1 L 570 1 L 586 16 L 699 16 L 699 206 L 676 229 L 1 229 L 1 24 Z" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="100 1860" stroke-opacity="0.78">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1960" dur="7.5s" repeatCount="indefinite"/>
+  </path>
+  <text x="28" y="34" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#737373">01 · SIH 2026 · GOVTECH</text>
+  <circle cx="676" cy="34" r="3" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="28" y="78" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="-0.8" fill="#FFFFFF">PRUDENCE AI</text>
+  <text x="28" y="112" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#D4D4D4">Automated architectural &amp; civil blueprint</text>
+  <text x="28" y="133" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#D4D4D4">compliance engine (DCR, NBC 2016, RERA).</text>
+  <g transform="translate(612, 119)" opacity="0.82">
+      <rect x="-36" y="-36" width="72" height="72" fill="none" stroke="#737373" stroke-width="1"/>
+      <rect x="-22" y="-22" width="44" height="44" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="5 4">
         <animateTransform attributeName="transform" type="rotate" from="0" to="90" dur="10s" repeatCount="indefinite"/>
       </rect>
-      <line x1="-46" y1="0" x2="46" y2="0" stroke="#FFFFFF" stroke-width="1.3">
-        <animateTransform attributeName="transform" type="translate" values="0,-32; 0,32; 0,-32" dur="3.2s" repeatCount="indefinite"/>
+      <line x1="-42" y1="0" x2="42" y2="0" stroke="#FFFFFF" stroke-width="1.3">
+        <animateTransform attributeName="transform" type="translate" values="0,-28; 0,28; 0,-28" dur="3.2s" repeatCount="indefinite"/>
       </line>
     </g>
-  <line x1="28" y1="178" x2="552" y2="178" stroke="#242424" stroke-width="1"/>
-  <text x="28" y="206" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#737373">REACT 19 · TYPESCRIPT · PYTHON · GEMINI · GROQ</text>
-  <text x="552" y="206" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF">OPEN ↗</text>
+  <line x1="28" y1="178" x2="672" y2="178" stroke="#262626" stroke-width="1"/>
+  <text x="28" y="206" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#737373">REACT 19 · TYPESCRIPT · PYTHON · GEMINI · GROQ</text>
+  <text x="672" y="206" text-anchor="end" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF">OPEN ↗</text>
 </svg>

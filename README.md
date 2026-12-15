@@ -47,20 +47,23 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./h-work-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./h-work-light.svg">
-  <img src="./h-work-dark.svg" width="100%" alt="03 Selected Work — 6 Featured Builds" />
+  <img src="./h-work-dark.svg" width="100%" alt="Selected Work — 10 Featured Builds" />
 </picture>
 
 <p align="center">
-  <a href="https://prudence-ai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-prudence-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-prudence-light.svg"><img src="./p-prudence-dark.svg" width="49%" alt="01 Prudence" /></picture></a>
-  <a href="https://kinetiq-gamma-three.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-kinetiq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-kinetiq-light.svg"><img src="./p-kinetiq-dark.svg" width="49%" alt="02 KInetiQ" /></picture></a>
-  <a href="https://codevault-app-azure.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-codevault-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-codevault-light.svg"><img src="./p-codevault-dark.svg" width="49%" alt="03 CodeVault" /></picture></a>
-  <a href="https://xpeer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-xpeer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-xpeer-light.svg"><img src="./p-xpeer-dark.svg" width="49%" alt="04 Xpeer" /></picture></a>
-  <a href="https://quizgenius-ai-plum.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-quizgenius-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-quizgenius-light.svg"><img src="./p-quizgenius-dark.svg" width="49%" alt="05 QuizGenius" /></picture></a>
-  <a href="https://github.com/sahil-exe-17/crypto-trading-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-cryptobot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-cryptobot-light.svg"><img src="./p-cryptobot-dark.svg" width="49%" alt="06 Crypto Trading Bot" /></picture></a>
-  <a href="https://lnkd.in/dt8WygUn"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-indiaintern-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-indiaintern-light.svg"><img src="./p-indiaintern-dark.svg" width="49%" alt="07 India Intern" /></picture></a>
-  <a href="https://sahil-tech.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-estateiq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-estateiq-light.svg"><img src="./p-estateiq-dark.svg" width="49%" alt="08 EstateIQ" /></picture></a>
-  <a href="https://github.com/sahil-exe-17/treenova-bst-visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-treenova-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-treenova-light.svg"><img src="./p-treenova-dark.svg" width="49%" alt="09 TreeNova" /></picture></a>
-  <a href="https://github.com/sahil-exe-17/stackflow-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-stackflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-stackflow-light.svg"><img src="./p-stackflow-dark.svg" width="49%" alt="10 StackFlow" /></picture></a>
+  <a href="https://prudence-ai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-prudence-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-prudence-light.svg"><img src="./p-prudence-dark.svg" width="59%" alt="01 Prudence AI" /></picture></a>
+  <a href="https://kinetiq-gamma-three.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-kinetiq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-kinetiq-light.svg"><img src="./p-kinetiq-dark.svg" width="39%" alt="02 KInetiQ" /></picture></a>
+  <br />
+  <a href="https://codevault-app-azure.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-codevault-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-codevault-light.svg"><img src="./p-codevault-dark.svg" width="39%" alt="03 CodeVault" /></picture></a>
+  <a href="https://xpeer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-xpeer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-xpeer-light.svg"><img src="./p-xpeer-dark.svg" width="59%" alt="04 Xpeer" /></picture></a>
+  <br />
+  <a href="https://quizgenius-ai-plum.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-quizgenius-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-quizgenius-light.svg"><img src="./p-quizgenius-dark.svg" width="32.3%" alt="05 QuizGenius" /></picture></a>
+  <a href="https://github.com/sahil-exe-17/crypto-trading-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-cryptobot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-cryptobot-light.svg"><img src="./p-cryptobot-dark.svg" width="32.3%" alt="06 Crypto Trading Bot" /></picture></a>
+  <a href="https://lnkd.in/dt8WygUn"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-indiaintern-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-indiaintern-light.svg"><img src="./p-indiaintern-dark.svg" width="32.3%" alt="07 India Intern" /></picture></a>
+  <br />
+  <a href="https://sahil-tech.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-estateiq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-estateiq-light.svg"><img src="./p-estateiq-dark.svg" width="32.3%" alt="08 EstateIQ" /></picture></a>
+  <a href="https://github.com/sahil-exe-17/treenova-bst-visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-treenova-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-treenova-light.svg"><img src="./p-treenova-dark.svg" width="32.3%" alt="09 TreeNova" /></picture></a>
+  <a href="https://github.com/sahil-exe-17/stackflow-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-stackflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-stackflow-light.svg"><img src="./p-stackflow-dark.svg" width="32.3%" alt="10 StackFlow" /></picture></a>
 </p>
 
 <p align="center">
