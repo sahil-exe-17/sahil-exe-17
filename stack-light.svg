@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="248" viewBox="0 0 1180 248" role="img" aria-label="Sahil Lale — Engineering Architecture and Stack">
+  <title>Sahil Lale — Engineering Stack Matrix</title>
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F2F2"/>
+    </linearGradient>
+    <pattern id="sGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E5E5E5" stroke-width="0.6" stroke-opacity="0.65"/>
+    </pattern>
+    <clipPath id="sClip">
+      <rect x="0" y="0" width="1180" height="248" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sClip)">
+    <rect width="1180" height="248" fill="url(#sBg)"/>
+    <rect width="1180" height="248" fill="url(#sGrid)"/>
+    <rect x="28" y="22" width="6" height="6" fill="#000000"/>
+    <text x="42" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#000000">ARCHITECTURE // SIGNAL PIPELINE</text>
+    <text x="1152" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#525252">MIT-WPU · SIH 2025 &amp; 2026</text>
+    <g><rect x="28" y="64" width="128" height="28" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/><text x="92" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#000000">AI / ML</text><line x1="156" y1="78" x2="246" y2="78" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="4 4"/><circle cx="156" cy="78" r="2.5" fill="#000000"><animate attributeName="cx" values="156;246" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></circle><rect x="246" y="64" width="906" height="28" rx="6" fill="#FAFAFA" fill-opacity="0.92" stroke="#E5E5E5" stroke-width="1"/><text x="264" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#262626">Scikit-Learn · XGBoost · MediaPipe · Gemini · Groq</text></g>
+    <g><rect x="28" y="106" width="128" height="28" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/><text x="92" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#000000">FRONTEND</text><line x1="156" y1="120" x2="246" y2="120" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="4 4"/><circle cx="156" cy="120" r="2.5" fill="#000000"><animate attributeName="cx" values="156;246" dur="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.9s" repeatCount="indefinite"/></circle><rect x="246" y="106" width="906" height="28" rx="6" fill="#FAFAFA" fill-opacity="0.92" stroke="#E5E5E5" stroke-width="1"/><text x="264" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#262626">React 19 · TypeScript · Vite · Tailwind · Three.js</text></g>
+    <g><rect x="28" y="148" width="128" height="28" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/><text x="92" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#000000">BACKEND</text><line x1="156" y1="162" x2="246" y2="162" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="4 4"/><circle cx="156" cy="162" r="2.5" fill="#000000"><animate attributeName="cx" values="156;246" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/></circle><rect x="246" y="148" width="906" height="28" rx="6" fill="#FAFAFA" fill-opacity="0.92" stroke="#E5E5E5" stroke-width="1"/><text x="264" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#262626">Python · FastAPI · RESTful Microservices · PostgreSQL</text></g>
+    <g><rect x="28" y="190" width="128" height="28" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/><text x="92" y="208" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#000000">SYSTEMS</text><line x1="156" y1="204" x2="246" y2="204" stroke="#D4D4D4" stroke-width="1" stroke-dasharray="4 4"/><circle cx="156" cy="204" r="2.5" fill="#000000"><animate attributeName="cx" values="156;246" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.5s" repeatCount="indefinite"/></circle><rect x="246" y="190" width="906" height="28" rx="6" fill="#FAFAFA" fill-opacity="0.92" stroke="#E5E5E5" stroke-width="1"/><text x="264" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#262626">C++ · C · Java · Algorithms · Data Structures</text></g>
+    <rect x="0.75" y="0.75" width="1178.5" height="246.5" rx="20" fill="none" stroke="#D4D4D4" stroke-width="1.5"/>
+  </g>
+</svg>
