@@ -35,6 +35,14 @@
 
   <br><br>
 
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-exe-17/sahil-exe-17/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahil-exe-17/sahil-exe-17/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/sahil-exe-17/sahil-exe-17/output/github-snake.svg" alt="Sahil Lale — GitHub Contribution Snake" width="100%">
+  </picture>
+
+  <br><br>
+
   <p>
     <a href="https://sahil-tech.netlify.app/"><code>PORTFOLIO ↗</code></a> &nbsp;·&nbsp;
     <a href="https://github.com/sahil-exe-17"><code>GITHUB ↗</code></a> &nbsp;·&nbsp;
