@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="52" viewBox="0 0 1180 52" role="img" aria-label="Kinetic Status Marquee">
+  <defs>
+    <clipPath id="mqC"><rect width="1180" height="52" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#mqC)">
+    <rect width="1180" height="52" fill="#000000"/>
+    <text x="0" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="3" fill="#FFFFFF">
+      AI SYSTEMS  ◆  COMPUTER VISION  ◆  REACT 19 + TYPESCRIPT  ◆  FASTAPI + PYTHON  ◆  SCIKIT-LEARN + XGBOOST  ◆  GEMINI + GROQ  ◆  AI SYSTEMS  ◆  COMPUTER VISION  ◆  REACT 19 + TYPESCRIPT  ◆
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="-920,0" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <rect x="0.75" y="0.75" width="1178.5" height="50.5" rx="12" fill="none" stroke="#242424" stroke-width="1.2"/>
+  </g>
+</svg>

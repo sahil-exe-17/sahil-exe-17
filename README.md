@@ -4,16 +4,32 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-      <img src="./dark.svg" alt="Sahil Lale — AI Engineer and Full-Stack Developer" width="100%">
+      <img src="./dark.svg" alt="Sahil Lale — AI Engineer and Full-Stack Architect" width="100%">
     </picture>
   </a>
 
   <br><br>
 
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./marquee-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./marquee-light.svg">
+    <img src="./marquee-dark.svg" alt="Sahil Lale — Engineering Marquee" width="100%">
+  </picture>
+
+  <br><br>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./stats-light.svg">
+    <img src="./stats-dark.svg" alt="Sahil Lale — Engineering Metrics" width="100%">
+  </picture>
+
+  <br><br>
+
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./projects-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./projects-light.svg">
-    <img src="./projects-dark.svg" alt="Sahil Lale — Deployed Systems & Selected Works" width="100%">
+    <img src="./projects-dark.svg" alt="Sahil Lale — Deployed Systems Bento" width="100%">
   </picture>
 
   <p>
@@ -30,7 +46,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./stack-light.svg">
-    <img src="./stack-dark.svg" alt="Sahil Lale — Architecture & Signal Pipeline" width="100%">
+    <img src="./stack-dark.svg" alt="Sahil Lale — Neural Architecture Bus" width="100%">
   </picture>
 
   <br><br>
@@ -42,6 +58,14 @@
   </picture>
 
   <br><br>
+
+  <a href="https://sahil-tech.netlify.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./footer-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./footer-light.svg">
+      <img src="./footer-dark.svg" alt="SAHIL.EXE — Monumental Footer" width="100%">
+    </picture>
+  </a>
 
   <p>
     <a href="https://sahil-tech.netlify.app/"><code>PORTFOLIO ↗</code></a> &nbsp;·&nbsp;
