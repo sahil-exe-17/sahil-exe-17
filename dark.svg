@@ -29,10 +29,10 @@
     <rect width="1180" height="556" fill="url(#hGrid)"/>
     <line x1="24" y1="48" x2="1156" y2="48" stroke="#242424" stroke-width="1"/>
     <rect x="24" y="19" width="7" height="7" fill="#FFFFFF"/>
-    <text x="40" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="2" fill="#FFFFFF">SAHIL LALE</text>
-    <text x="590" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.8" fill="#737373">18.5204° N · 73.8567° E — PUNE, IN</text>
+    <text x="40" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="2" fill="#FFFFFF">SAHIL LALE</text>
+    <text x="590" y="27" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.8" fill="#737373">18.5204° N · 73.8567° E — PUNE, IN</text>
     <circle cx="1096" cy="23" r="3" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.3s" repeatCount="indefinite"/></circle>
-    <text x="1107" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">ONLINE</text>
+    <text x="1107" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">ONLINE</text>
 
     <!-- LEFT HUD -->
     <rect x="24" y="62" width="416" height="440" rx="14" fill="#080808" fill-opacity="0.90" stroke="#242424" stroke-width="1.2"/>
@@ -847,9 +847,9 @@
     </g>
     <path d="M 42 90 L 42 80 L 52 80 M 422 90 L 422 80 L 412 80 M 42 348 L 42 358 L 52 358 M 422 348 L 422 358 L 412 358" fill="none" stroke="#737373" stroke-width="1.2"/>
     <line x1="44" y1="376" x2="420" y2="376" stroke="#242424" stroke-width="1"/>
-    <text x="44" y="398" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">PORTRAIT · PUNE, IN</text>
+    <text x="44" y="398" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">PORTRAIT · PUNE, IN</text>
     <text x="44" y="426" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF">Systems &amp; Full-Stack</text>
-    <text x="44" y="448" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#737373">Scalable Web · Real-Time Architectures</text>
+    <text x="44" y="448" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#737373">Scalable Web · Real-Time Architectures</text>
     <path d="M 44 478 Q 91 462, 138 478 T 232 478 T 326 478 T 420 478" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity="0.7">
       <animate attributeName="d" values="M 44 478 Q 91 462, 138 478 T 232 478 T 326 478 T 420 478;M 44 478 Q 91 494, 138 478 T 232 478 T 326 478 T 420 478;M 44 478 Q 91 462, 138 478 T 232 478 T 326 478 T 420 478" dur="3.4s" repeatCount="indefinite"/>
     </path>
@@ -864,37 +864,41 @@
       <ellipse rx="32" ry="11" fill="none" stroke="#FFFFFF" stroke-width="0.9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/></ellipse>
       <ellipse rx="11" ry="32" fill="none" stroke="#FFFFFF" stroke-width="0.9"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/></ellipse>
       <circle r="3" fill="#FFFFFF"/>
+      <circle r="8" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.7">
+        <animate attributeName="r" values="8;44" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
     </g>
-    <text x="466" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="2.2" fill="#737373">HELLO, I AM</text>
+    <text x="466" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2.2" fill="#737373">HELLO, I AM</text>
     <text x="464" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-3" fill="#FFFFFF">SAHIL</text>
     <text x="696" y="172" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-3" fill="none" stroke="url(#shine)" stroke-width="2">LALE</text>
-      <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="1">SOFTWARE ENGINEER<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.220;0.245;0.97;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="0">FULL-STACK ARCHITECT<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.470;0.495;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="0">SYSTEMS BUILDER<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.720;0.745;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="466" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="0">MIT-WPU · B.TECH CSE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.970;0.995;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="466" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="1">SOFTWARE ENGINEER<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.220;0.245;0.97;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="466" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="0">FULL-STACK ARCHITECT<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.470;0.495;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="466" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="0">SYSTEMS BUILDER<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.720;0.745;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="466" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#D4D4D4" opacity="0">MIT-WPU · B.TECH CSE<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.970;0.995;1" dur="12s" repeatCount="indefinite"/></text>
     <rect x="466" y="238" width="670" height="1" fill="#242424"/>
 
     <rect x="466" y="254" width="328" height="74" rx="10" fill="#030303" stroke="#242424" stroke-width="1"/>
-    <text x="482" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">ENGINEERING FOCUS</text>
+    <text x="482" y="276" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">ENGINEERING FOCUS</text>
     <text x="482" y="298" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Full-Stack · Systems · CV</text>
-    <text x="482" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#737373">React 19 · FastAPI · TypeScript · C++</text>
+    <text x="482" y="316" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#737373">React 19 · FastAPI · TypeScript · C++</text>
 
     <rect x="808" y="254" width="328" height="74" rx="10" fill="#030303" stroke="#242424" stroke-width="1"/>
-    <text x="824" y="276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">EDUCATION</text>
+    <text x="824" y="276" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">EDUCATION</text>
     <text x="824" y="298" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Integrated B.Tech CSE</text>
-    <text x="824" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#737373">MIT-WPU · 8.9 CGPA · Distinction</text>
+    <text x="824" y="316" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#737373">MIT-WPU · 8.9 CGPA · Distinction</text>
 
     <rect x="466" y="340" width="328" height="74" rx="10" fill="#030303" stroke="#242424" stroke-width="1"/>
-    <text x="482" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">HACKATHONS</text>
+    <text x="482" y="362" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">HACKATHONS</text>
     <text x="482" y="384" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Smart India Hackathon</text>
-    <text x="482" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#737373">SIH 2025 &amp; SIH 2026</text>
+    <text x="482" y="402" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#737373">SIH 2025 &amp; SIH 2026</text>
 
     <rect x="808" y="340" width="328" height="74" rx="10" fill="#030303" stroke="#242424" stroke-width="1"/>
-    <text x="824" y="362" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">COORDINATES</text>
+    <text x="824" y="362" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#737373">COORDINATES</text>
     <text x="824" y="384" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Pune, Maharashtra, India</text>
-    <text x="824" y="402" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#737373">sahil-tech.netlify.app</text>
+    <text x="824" y="402" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#737373">sahil-tech.netlify.app</text>
 
-    <text x="466" y="454" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">BUILD TELEMETRY</text>
+    <text x="466" y="454" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">BUILD TELEMETRY</text>
       <rect x="466.0" y="478" width="3.2" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;12;3" dur="0.60s" repeatCount="indefinite"/><animate attributeName="y" values="489;480;489" dur="0.60s" repeatCount="indefinite"/></rect>
       <rect x="473.2" y="478" width="3.2" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;16;3" dur="0.78s" repeatCount="indefinite"/><animate attributeName="y" values="489;476;489" dur="0.78s" repeatCount="indefinite"/></rect>
       <rect x="480.4" y="478" width="3.2" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;20;3" dur="0.96s" repeatCount="indefinite"/><animate attributeName="y" values="489;472;489" dur="0.96s" repeatCount="indefinite"/></rect>
@@ -923,12 +927,12 @@
       <rect x="646.0" y="478" width="3.2" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;12;3" dur="0.78s" repeatCount="indefinite"/><animate attributeName="y" values="489;480;489" dur="0.78s" repeatCount="indefinite"/></rect>
       <rect x="653.2" y="478" width="3.2" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;16;3" dur="0.96s" repeatCount="indefinite"/><animate attributeName="y" values="489;476;489" dur="0.96s" repeatCount="indefinite"/></rect>
       <rect x="660.4" y="478" width="3.2" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;20;3" dur="1.14s" repeatCount="indefinite"/><animate attributeName="y" values="489;472;489" dur="1.14s" repeatCount="indefinite"/></rect>
-    <text x="1136" y="472" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#FFFFFF">~/sahil-exe-17 $ ship --prod</text>
-    <text x="1136" y="490" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#737373">26+ PUBLIC REPOS · MIT-WPU CSE</text>
+    <text x="1136" y="472" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">~/sahil-exe-17 $ ship --prod</text>
+    <text x="1136" y="490" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="#737373">26+ PUBLIC REPOS · MIT-WPU CSE</text>
 
     <line x1="24" y1="510" x2="1156" y2="510" stroke="#242424" stroke-width="1"/>
     <g clip-path="url(#mClip)">
-      <text x="24" y="534" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#737373">
+      <text x="24" y="534" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#737373">
         PRUDENCE  ◆  KINETIQ  ◆  CODEVAULT  ◆  XPEER  ◆  QUIZGENIUS  ◆  TREENOVA  ◆  ESTATEIQ  ◆  STOCKSENSE  ◆  PRUDENCE  ◆  KINETIQ  ◆  CODEVAULT  ◆
         <animateTransform attributeName="transform" type="translate" from="0,0" to="-760,0" dur="17s" repeatCount="indefinite"/>
       </text>
