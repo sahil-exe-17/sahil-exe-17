@@ -33,6 +33,12 @@
 </p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./divider-light.svg">
+  <img src="./divider-dark.svg" width="100%" alt="" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./tags-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./tags-light.svg">
   <img src="./tags-dark.svg" width="100%" alt="01 Tech & Systems Matrix — 28 Verified Tags" />
@@ -42,6 +48,12 @@
   <source media="(prefers-color-scheme: dark)" srcset="./about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./about-light.svg">
   <img src="./about-dark.svg" width="100%" alt="02 Operator Brief — Integrated B.Tech CSE at MIT-WPU" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./divider-light.svg">
+  <img src="./divider-dark.svg" width="100%" alt="" />
 </picture>
 
 <picture>
@@ -89,6 +101,12 @@
 </p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./divider-light.svg">
+  <img src="./divider-dark.svg" width="100%" alt="" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./build-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./build-light.svg">
   <img src="./build-dark.svg" width="100%" alt="04 Engineering Capabilities" />
@@ -110,6 +128,12 @@
   <source media="(prefers-color-scheme: dark)" srcset="./hack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./hack-light.svg">
   <img src="./hack-dark.svg" width="100%" alt="06 Hackathons & Milestones" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./divider-light.svg">
+  <img src="./divider-dark.svg" width="100%" alt="" />
 </picture>
 
 <picture>
@@ -137,6 +161,12 @@
     <img src="https://raw.githubusercontent.com/sahil-exe-17/sahil-exe-17/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake" />
   </picture>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./divider-light.svg">
+  <img src="./divider-dark.svg" width="100%" alt="" />
+</picture>
 
 <p align="center">
   <a href="https://github.com/sahil-exe-17/Prudence-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./star-prudence-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./star-prudence-light.svg"><img src="./star-prudence-dark.svg" height="38" alt="Star Prudence" /></picture></a>

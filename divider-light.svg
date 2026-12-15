@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="22" viewBox="0 0 1180 22" role="img" aria-label="Section Divider">
+  <line x1="0" y1="11" x2="1180" y2="11" stroke="#D4D4D4" stroke-width="1"/>
+  <polygon points="590,6 595,11 590,16 585,11" fill="#525252"/>
+  <circle cx="0" cy="11" r="2.2" fill="#000000">
+    <animate attributeName="cx" values="0;1180;0" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
