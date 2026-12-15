@@ -22,6 +22,11 @@
     </pattern>
     <clipPath id="hClip"><rect width="1180" height="540" rx="22"/></clipPath>
     <clipPath id="pClip"><rect x="34" y="42" width="380" height="310" rx="14"/></clipPath>
+    <mask id="scanReveal">
+      <rect x="34" y="42" width="380" height="0" fill="#FFFFFF">
+        <animate attributeName="height" values="0;310" dur="2.6s" begin="0.2s" fill="freeze"/>
+      </rect>
+    </mask>
   </defs>
 
   <g clip-path="url(#hClip)">
@@ -35,9 +40,10 @@
     </rect>
 
     <g clip-path="url(#pClip)">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="5.5s" repeatCount="indefinite"/>
-        <circle cx="177.2" cy="93.6" r="0.84" fill="#000000" opacity="0.36"/>
+      <g mask="url(#scanReveal)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="5.5s" repeatCount="indefinite"/>
+          <circle cx="177.2" cy="93.6" r="0.84" fill="#000000" opacity="0.36"/>
         <circle cx="184.4" cy="93.6" r="0.84" fill="#000000" opacity="0.36"/>
         <circle cx="191.6" cy="93.6" r="0.84" fill="#000000" opacity="0.36"/>
         <circle cx="198.8" cy="93.6" r="0.84" fill="#000000" opacity="0.36"/>
@@ -827,9 +833,17 @@
         <circle cx="357.2" cy="316.8" r="0.84" fill="#000000" opacity="0.36"/>
         <circle cx="364.4" cy="316.8" r="0.84" fill="#000000" opacity="0.36"/>
         <circle cx="371.6" cy="316.8" r="0.84" fill="#000000" opacity="0.36"/>
+        </g>
       </g>
-      <rect x="34" y="42" width="380" height="22" fill="url(#scanG)">
-        <animateTransform attributeName="transform" type="translate" values="0,-22; 0,320" dur="4.2s" repeatCount="indefinite"/>
+      <!-- Initial laser beam synced 1:1 with the reveal mask -->
+      <rect x="34" y="40" width="380" height="4" fill="#000000" opacity="0">
+        <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.05;0.92;1" dur="2.6s" begin="0.2s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,310" dur="2.6s" begin="0.2s" fill="freeze"/>
+      </rect>
+      <!-- Gentle continuous ambient scanline after reveal -->
+      <rect x="34" y="42" width="380" height="22" fill="url(#scanG)" opacity="0">
+        <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.99;1" dur="2.9s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="translate" values="0,-22; 0,320" dur="4.5s" begin="2.9s" repeatCount="indefinite"/>
       </rect>
     </g>
 
