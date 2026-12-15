@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="84" viewBox="0 0 1180 84" role="img" aria-label="ON GITHUB">
+  <rect width="1180" height="84" rx="16" fill="#000000"/>
+  <line x1="0" y1="42" x2="36" y2="42" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="52" y="48" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">06 // ON GITHUB</text>
+  <text x="1152" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#737373">LIVE STATS &amp;amp; CONTRIBUTIONS</text>
+</svg>

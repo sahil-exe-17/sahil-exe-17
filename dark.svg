@@ -11,41 +11,33 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="shine" x1="-100%" y1="0%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.18"/>
       <animate attributeName="x1" values="-100%;200%" dur="5.5s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0%;300%" dur="5.5s" repeatCount="indefinite"/>
     </linearGradient>
     <pattern id="hGrid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#181818" stroke-width="0.6"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#161616" stroke-width="0.6"/>
     </pattern>
     <clipPath id="hClip"><rect width="1180" height="620" rx="22"/></clipPath>
     <clipPath id="pClip"><rect x="44" y="84" width="392" height="312" rx="14"/></clipPath>
     <clipPath id="mClip"><rect x="36" y="566" width="1108" height="32"/></clipPath>
   </defs>
-
   <g clip-path="url(#hClip)">
     <rect width="1180" height="620" fill="url(#hBg)"/>
     <rect width="1180" height="620" fill="url(#hGrid)"/>
-
-    <!-- Top Editorial HUD Bar -->
     <line x1="36" y1="58" x2="1144" y2="58" stroke="#242424" stroke-width="1"/>
     <rect x="36" y="25" width="8" height="8" fill="#FFFFFF"/>
-    <text x="54" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="2" fill="#FFFFFF">SAHIL.EXE // V3.0</text>
+    <text x="54" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="800" letter-spacing="2" fill="#FFFFFF">SAHIL.EXE // PROFILE</text>
     <text x="590" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.8" fill="#737373">18.5204° N · 73.8567° E — PUNE, IN</text>
-    <circle cx="1084" cy="29" r="3.5" fill="#FFFFFF">
-      <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/>
-    </circle>
+    <circle cx="1084" cy="29" r="3.5" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></circle>
     <text x="1096" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">ONLINE</text>
 
-    <!-- LEFT: HALFTONE PORTRAIT + ORBITAL RINGS -->
-    <rect x="36" y="76" width="408" height="474" rx="16" fill="#0A0A0A" fill-opacity="0.82" stroke="#242424" stroke-width="1.2"/>
+    <rect x="36" y="76" width="408" height="474" rx="16" fill="#0A0A0A" fill-opacity="0.86" stroke="#242424" stroke-width="1.2"/>
     <rect x="36" y="76" width="408" height="474" rx="16" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="140 1650" stroke-opacity="0.75">
       <animate attributeName="stroke-dashoffset" from="0" to="-1790" dur="8s" repeatCount="indefinite"/>
     </rect>
-
-    <!-- Orbital Rings Behind Portrait -->
     <g transform="translate(240, 240)" opacity="0.16">
       <circle r="142" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="4 8">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
@@ -57,12 +49,8 @@
         <animateTransform attributeName="transform" type="rotate" from="28" to="-332" dur="26s" repeatCount="indefinite"/>
       </ellipse>
     </g>
-
-    <!-- Portrait Frame + Halftone Dots -->
     <g clip-path="url(#pClip)">
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="6s" repeatCount="indefinite"/>
-        <circle cx="190.6" cy="127.8" r="0.89" fill="#FFFFFF" opacity="0.36"/>
+      <g><animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="6s" repeatCount="indefinite"/><circle cx="190.6" cy="127.8" r="0.89" fill="#FFFFFF" opacity="0.36"/>
         <circle cx="198.2" cy="127.8" r="0.89" fill="#FFFFFF" opacity="0.36"/>
         <circle cx="205.8" cy="127.8" r="0.89" fill="#FFFFFF" opacity="0.36"/>
         <circle cx="213.4" cy="127.8" r="0.89" fill="#FFFFFF" opacity="0.36"/>
@@ -851,59 +839,39 @@
         <circle cx="373.0" cy="363.4" r="0.89" fill="#FFFFFF" opacity="0.36"/>
         <circle cx="380.6" cy="363.4" r="0.89" fill="#FFFFFF" opacity="0.36"/>
         <circle cx="388.2" cy="363.4" r="0.89" fill="#FFFFFF" opacity="0.36"/>
-        <circle cx="395.8" cy="363.4" r="0.89" fill="#FFFFFF" opacity="0.36"/>
-      </g>
+        <circle cx="395.8" cy="363.4" r="0.89" fill="#FFFFFF" opacity="0.36"/></g>
       <rect x="44" y="84" width="392" height="24" fill="url(#scanG)">
         <animateTransform attributeName="transform" type="translate" values="0,-24; 0,320" dur="3.8s" repeatCount="indefinite"/>
       </rect>
     </g>
-
-    <!-- Chamfer Reticles -->
     <path d="M 52 104 L 52 92 L 64 92 M 428 104 L 428 92 L 416 92 M 52 376 L 52 388 L 64 388 M 428 376 L 428 388 L 416 388" fill="none" stroke="#737373" stroke-width="1.2"/>
-
-    <!-- Left Bottom Telemetry -->
     <line x1="56" y1="412" x2="424" y2="412" stroke="#242424" stroke-width="1"/>
     <text x="56" y="438" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="2" fill="#737373">IDENTITY MATRIX // 790 PTS</text>
     <text x="56" y="468" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">AI &amp; Full-Stack</text>
     <text x="56" y="492" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#737373">Intelligent Systems · Zero-Bloat Web</text>
-
-    <!-- Animated Sine Wave -->
     <path d="M 56 524 Q 102 508, 148 524 T 240 524 T 332 524 T 424 524" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity="0.65">
       <animate attributeName="d" values="M 56 524 Q 102 508, 148 524 T 240 524 T 332 524 T 424 524;M 56 524 Q 102 540, 148 524 T 240 524 T 332 524 T 424 524;M 56 524 Q 102 508, 148 524 T 240 524 T 332 524 T 424 524" dur="3.6s" repeatCount="indefinite"/>
     </path>
 
-    <!-- RIGHT: MONUMENTAL TYPOGRAPHY + SPECS -->
-    <rect x="460" y="76" width="684" height="474" rx="16" fill="#0A0A0A" fill-opacity="0.82" stroke="#242424" stroke-width="1.2"/>
+    <rect x="460" y="76" width="684" height="474" rx="16" fill="#0A0A0A" fill-opacity="0.86" stroke="#242424" stroke-width="1.2"/>
     <rect x="460" y="76" width="684" height="474" rx="16" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-dasharray="180 2140" stroke-opacity="0.7">
       <animate attributeName="stroke-dashoffset" from="-1100" to="-3420" dur="10s" repeatCount="indefinite"/>
     </rect>
-
-    <!-- Top-Right 3D Wireframe Gyro -->
     <g transform="translate(1078, 134)" opacity="0.35">
       <circle r="34" fill="none" stroke="#FFFFFF" stroke-width="1"/>
-      <ellipse rx="34" ry="12" fill="none" stroke="#FFFFFF" stroke-width="0.9">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse rx="12" ry="34" fill="none" stroke="#FFFFFF" stroke-width="0.9">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
-      </ellipse>
+      <ellipse rx="34" ry="12" fill="none" stroke="#FFFFFF" stroke-width="0.9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></ellipse>
+      <ellipse rx="12" ry="34" fill="none" stroke="#FFFFFF" stroke-width="0.9"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/></ellipse>
       <circle r="3" fill="#FFFFFF"/>
     </g>
-
-    <text x="488" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#737373">SYSTEM.PROFILE // 01</text>
-
-    <!-- Monumental Split Name -->
+    <text x="488" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#737373">HELLO, I AM</text>
     <text x="486" y="194" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="-3" fill="#FFFFFF">SAHIL</text>
     <text x="726" y="194" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="-3" fill="none" stroke="url(#shine)" stroke-width="2">LALE</text>
-
-    <!-- Rotating Role + Cursor -->
-      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="1">AI ENGINEER<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.225;0.246;0.97;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="0">FULL-STACK ARCHITECT<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.271;0.475;0.496;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="0">ML SYSTEMS BUILDER<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.521;0.725;0.746;1" dur="12s" repeatCount="indefinite"/></text>
-      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="0">CS UNDERGRAD // MIT-WPU<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.771;0.975;0.996;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="1">AI ENGINEER<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.220;0.245;0.97;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="0">FULL-STACK ARCHITECT<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;0.470;0.495;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="0">ML SYSTEMS BUILDER<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.520;0.720;0.745;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="488" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#D4D4D4" opacity="0">CS UNDERGRAD // MIT-WPU<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.770;0.970;0.995;1" dur="12s" repeatCount="indefinite"/></text>
     <rect x="488" y="266" width="628" height="1" fill="#242424"/>
 
-    <!-- 2x2 Minimalist Spec Grid -->
     <rect x="488" y="286" width="306" height="84" rx="10" fill="#030303" stroke="#242424" stroke-width="1"/>
     <text x="506" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">SPECIALIZATION</text>
     <text x="506" y="336" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">AI / ML &amp; Full-Stack</text>
@@ -917,14 +885,13 @@
     <rect x="488" y="384" width="306" height="84" rx="10" fill="#030303" stroke="#242424" stroke-width="1"/>
     <text x="506" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">HACKATHONS</text>
     <text x="506" y="434" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Smart India Hackathon</text>
-    <text x="506" y="453" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#737373">SIH 2025 &amp; SIH 2026 Builds</text>
+    <text x="506" y="453" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#737373">SIH 2025 &amp; SIH 2026</text>
 
     <rect x="810" y="384" width="306" height="84" rx="10" fill="#030303" stroke="#242424" stroke-width="1"/>
     <text x="828" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">LOCATION</text>
     <text x="828" y="434" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Pune, India</text>
     <text x="828" y="453" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#737373">sahil-tech.netlify.app</text>
 
-    <!-- Bottom Telemetry Bar inside Right Panel -->
     <text x="488" y="502" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#737373">SIGNAL TELEMETRY</text>
       <rect x="488.0" y="534" width="3.5" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;12;3" dur="0.65s" repeatCount="indefinite"/><animate attributeName="y" values="545;536;545" dur="0.65s" repeatCount="indefinite"/></rect>
       <rect x="495.5" y="534" width="3.5" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;16;3" dur="0.84s" repeatCount="indefinite"/><animate attributeName="y" values="545;532;545" dur="0.84s" repeatCount="indefinite"/></rect>
@@ -951,9 +918,8 @@
       <rect x="653.0" y="534" width="3.5" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;20;3" dur="1.41s" repeatCount="indefinite"/><animate attributeName="y" values="545;528;545" dur="1.41s" repeatCount="indefinite"/></rect>
       <rect x="660.5" y="534" width="3.5" height="3" rx="1.5" fill="#FFFFFF" opacity="0.85"><animate attributeName="height" values="3;24;3" dur="1.60s" repeatCount="indefinite"/><animate attributeName="y" values="545;524;545" dur="1.60s" repeatCount="indefinite"/></rect>
     <text x="1116" y="520" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#FFFFFF">~/sahil-exe-17 $ ship --prod</text>
-    <text x="1116" y="538" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#737373">26+ REPOS · 16+ DEPLOYED APPS</text>
+    <text x="1116" y="538" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#737373">26+ PUBLIC REPOS · MIT-WPU CSE</text>
 
-    <!-- Bottom Scrolling Marquee Strip -->
     <line x1="36" y1="564" x2="1144" y2="564" stroke="#242424" stroke-width="1"/>
     <g clip-path="url(#mClip)">
       <text x="36" y="586" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2.5" fill="#737373">
@@ -961,7 +927,6 @@
         <animateTransform attributeName="transform" type="translate" from="0,0" to="-740,0" dur="18s" repeatCount="indefinite"/>
       </text>
     </g>
-
     <rect x="0.75" y="0.75" width="1178.5" height="618.5" rx="22" fill="none" stroke="#242424" stroke-width="1.5"/>
   </g>
 </svg>

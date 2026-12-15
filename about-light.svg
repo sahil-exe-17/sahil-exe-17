@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="330" viewBox="0 0 1180 330" role="img" aria-label="About Sahil Lale">
+  <defs>
+    <clipPath id="abC"><rect width="1180" height="330" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#abC)">
+    <rect width="1180" height="330" fill="#FFFFFF"/>
+    <rect x="1" y="1" width="1178" height="328" rx="22" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1.5"/>
+    <text x="44" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#525252">01 // ABOUT</text>
+    <text x="44" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.2" fill="#000000">hello, i'm Sahil.</text>
+    <text x="44" y="154" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#262626">An AI Engineer &amp; Full-Stack Developer from Pune turning complex</text>
+    <text x="44" y="182" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#262626">computational problems into fast, intelligent, zero-bloat software.</text>
+    <text x="44" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#525252">I engineer ML &amp; computer vision pipelines, LLM-powered workflows, and</text>
+    <text x="44" y="252" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#525252">responsive React + FastAPI platforms built for real-world scale.</text>
+    <line x1="690" y1="44" x2="690" y2="286" stroke="#D4D4D4" stroke-width="1"/>
+    <text x="726" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" fill="#525252">STUDYING</text>
+    <text x="726" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Integrated B.Tech CSE — MIT-WPU (8.9 CGPA)</text>
+    <text x="726" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" fill="#525252">SCHOLARSHIP</text>
+    <text x="726" y="162" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Academic Distinction Scholarship (2024)</text>
+    <text x="726" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" fill="#525252">HACKATHONS</text>
+    <text x="726" y="228" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Smart India Hackathon 2025 &amp; 2026</text>
+    <text x="726" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.8" fill="#525252">BASED IN</text>
+    <text x="726" y="294" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000">Pune, Maharashtra, India</text>
+  </g>
+</svg>
