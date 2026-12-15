@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: sahil-exe-17
           outputs: |
-            dist/github-snake.svg?color_snake=16a34a&color_dots=e5e5e5,404040,262626,171717,000000
-            dist/github-snake-dark.svg?color_snake=22c55e&color_dots=080808,121212,1c1c1c,282828,363636
+            dist/github-snake.svg?color_snake=%2316a34a&color_dots=%23e5e5e5,%23404040,%23262626,%23171717,%23000000
+            dist/github-snake-dark.svg?color_snake=%2322c55e&color_dots=%230a0a0a,%23171717,%23262626,%23363636,%234a4a4a
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
