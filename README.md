@@ -38,6 +38,10 @@
   <a href="https://xpeer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-xpeer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-xpeer-light.svg"><img src="./p-xpeer-dark.svg" width="49%" alt="04 Xpeer" /></picture></a>
   <a href="https://quizgenius-ai-plum.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-quizgenius-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-quizgenius-light.svg"><img src="./p-quizgenius-dark.svg" width="49%" alt="05 QuizGenius" /></picture></a>
   <a href="https://github.com/sahil-exe-17/crypto-trading-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-cryptobot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-cryptobot-light.svg"><img src="./p-cryptobot-dark.svg" width="49%" alt="06 Crypto Trading Bot" /></picture></a>
+  <a href="https://lnkd.in/dt8WygUn"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-indiaintern-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-indiaintern-light.svg"><img src="./p-indiaintern-dark.svg" width="49%" alt="07 India Intern" /></picture></a>
+  <a href="https://sahil-tech.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-estateiq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-estateiq-light.svg"><img src="./p-estateiq-dark.svg" width="49%" alt="08 EstateIQ" /></picture></a>
+  <a href="https://github.com/sahil-exe-17/treenova-bst-visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-treenova-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-treenova-light.svg"><img src="./p-treenova-dark.svg" width="49%" alt="09 TreeNova" /></picture></a>
+  <a href="https://github.com/sahil-exe-17/stackflow-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./p-stackflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./p-stackflow-light.svg"><img src="./p-stackflow-dark.svg" width="49%" alt="10 StackFlow" /></picture></a>
 </p>
 
 <p align="center">
@@ -48,7 +52,9 @@
     <a href="https://github.com/sahil-exe-17/CodeVault">CodeVault</a> ·
     <a href="https://github.com/sahil-exe-17/Xpeer">Xpeer</a> ·
     <a href="https://github.com/sahil-exe-17/quizgenius-ai">QuizGenius</a> ·
-    <a href="https://github.com/sahil-exe-17/crypto-trading-bot">Crypto Bot</a>
+    <a href="https://github.com/sahil-exe-17/crypto-trading-bot">Crypto Bot</a> ·
+    <a href="https://github.com/sahil-exe-17/treenova-bst-visualizer">TreeNova</a> ·
+    <a href="https://github.com/sahil-exe-17/stackflow-ai">StackFlow</a>
     &nbsp;&nbsp;|&nbsp;&nbsp; live &nbsp;→&nbsp;
     <a href="https://prudence-ai.vercel.app">Prudence</a> ·
     <a href="https://kinetiq-gamma-three.vercel.app">KInetiQ</a> ·
@@ -87,6 +93,10 @@
 <p align="center">
   <img height="165" src="https://github-readme-stats.shion.dev/api?username=sahil-exe-17&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&hide_border=true&border_radius=18&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=d4d4d4&custom_title=commits%2C%20stars%20%26%20PRs" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=sahil-exe-17&hide_border=true&border_radius=18&background=0a0a0a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=d4d4d4&sideNums=ffffff&sideLabels=737373&dates=737373&stroke=242424" alt="GitHub contribution streak" />
+  <br />
+  <a href="https://github.com/sahil-exe-17/Prudence-ai"><img width="32%" src="https://github-readme-stats.shion.dev/api/pin/?username=sahil-exe-17&repo=Prudence-ai&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=d4d4d4&border_color=242424&border_radius=16" alt="Prudence-ai" /></a>
+  <a href="https://github.com/sahil-exe-17/AI-Physiotherapy-Coach"><img width="32%" src="https://github-readme-stats.shion.dev/api/pin/?username=sahil-exe-17&repo=AI-Physiotherapy-Coach&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=d4d4d4&border_color=242424&border_radius=16" alt="AI-Physiotherapy-Coach" /></a>
+  <a href="https://github.com/sahil-exe-17/CodeVault"><img width="32%" src="https://github-readme-stats.shion.dev/api/pin/?username=sahil-exe-17&repo=CodeVault&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=d4d4d4&border_color=242424&border_radius=16" alt="CodeVault" /></a>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-exe-17/sahil-exe-17/output/github-snake-dark.svg">
